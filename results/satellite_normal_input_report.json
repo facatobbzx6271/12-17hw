@@ -1,0 +1,607 @@
+{
+  "scenario": "衛星應用：正常情境",
+  "source_file": "satellite_normal_input.json",
+  "quantum": 2,
+  "algorithms": {
+    "FCFS": {
+      "metrics": {
+        "avg_waiting_time": 5.625,
+        "avg_turnaround_time": 10.625,
+        "avg_cat_a_first_response": 8.0,
+        "deadline_jobs_count": 5,
+        "overdue_count": 2,
+        "overdue_ratio": 0.4,
+        "avg_waiting_by_category": {
+          "A類": 8.0,
+          "B類": 7.333,
+          "C類": 2.333
+        },
+        "total_makespan": 40
+      },
+      "segments": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 0,
+          "end": 10
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "start": 10,
+          "end": 13
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 15,
+          "end": 24
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "start": 24,
+          "end": 28
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 32,
+          "end": 40
+        }
+      ],
+      "per_job": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 0,
+          "cpu_burst": 10,
+          "first_start": 0,
+          "first_response": 0,
+          "completion_time": 10,
+          "waiting_time": 0,
+          "turnaround_time": 10,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 2,
+          "cpu_burst": 3,
+          "first_start": 10,
+          "first_response": 8,
+          "completion_time": 13,
+          "waiting_time": 8,
+          "turnaround_time": 11,
+          "deadline": 17,
+          "overdue": false
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 5,
+          "cpu_burst": 2,
+          "first_start": 13,
+          "first_response": 8,
+          "completion_time": 15,
+          "waiting_time": 8,
+          "turnaround_time": 10,
+          "deadline": 10,
+          "overdue": true
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 12,
+          "cpu_burst": 9,
+          "first_start": 15,
+          "first_response": 3,
+          "completion_time": 24,
+          "waiting_time": 3,
+          "turnaround_time": 12,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 14,
+          "cpu_burst": 4,
+          "first_start": 24,
+          "first_response": 10,
+          "completion_time": 28,
+          "waiting_time": 10,
+          "turnaround_time": 14,
+          "deadline": 29,
+          "overdue": false
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 20,
+          "cpu_burst": 1,
+          "first_start": 28,
+          "first_response": 8,
+          "completion_time": 29,
+          "waiting_time": 8,
+          "turnaround_time": 9,
+          "deadline": 25,
+          "overdue": true
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 25,
+          "cpu_burst": 3,
+          "first_start": 29,
+          "first_response": 4,
+          "completion_time": 32,
+          "waiting_time": 4,
+          "turnaround_time": 7,
+          "deadline": 40,
+          "overdue": false
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 28,
+          "cpu_burst": 8,
+          "first_start": 32,
+          "first_response": 4,
+          "completion_time": 40,
+          "waiting_time": 4,
+          "turnaround_time": 12,
+          "deadline": null,
+          "overdue": null
+        }
+      ]
+    },
+    "SJF": {
+      "metrics": {
+        "avg_waiting_time": 4.875,
+        "avg_turnaround_time": 9.875,
+        "avg_cat_a_first_response": 6.5,
+        "deadline_jobs_count": 5,
+        "overdue_count": 2,
+        "overdue_ratio": 0.4,
+        "avg_waiting_by_category": {
+          "A類": 6.5,
+          "B類": 5.0,
+          "C類": 3.667
+        },
+        "total_makespan": 40
+      },
+      "segments": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 0,
+          "end": 10
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "start": 10,
+          "end": 12
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "start": 15,
+          "end": 19
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 19,
+          "end": 28
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "start": 28,
+          "end": 29
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 32,
+          "end": 40
+        }
+      ],
+      "per_job": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 0,
+          "cpu_burst": 10,
+          "first_start": 0,
+          "first_response": 0,
+          "completion_time": 10,
+          "waiting_time": 0,
+          "turnaround_time": 10,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 2,
+          "cpu_burst": 3,
+          "first_start": 12,
+          "first_response": 10,
+          "completion_time": 15,
+          "waiting_time": 10,
+          "turnaround_time": 13,
+          "deadline": 17,
+          "overdue": false
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 5,
+          "cpu_burst": 2,
+          "first_start": 10,
+          "first_response": 5,
+          "completion_time": 12,
+          "waiting_time": 5,
+          "turnaround_time": 7,
+          "deadline": 10,
+          "overdue": true
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 12,
+          "cpu_burst": 9,
+          "first_start": 19,
+          "first_response": 7,
+          "completion_time": 28,
+          "waiting_time": 7,
+          "turnaround_time": 16,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 14,
+          "cpu_burst": 4,
+          "first_start": 15,
+          "first_response": 1,
+          "completion_time": 19,
+          "waiting_time": 1,
+          "turnaround_time": 5,
+          "deadline": 29,
+          "overdue": false
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 20,
+          "cpu_burst": 1,
+          "first_start": 28,
+          "first_response": 8,
+          "completion_time": 29,
+          "waiting_time": 8,
+          "turnaround_time": 9,
+          "deadline": 25,
+          "overdue": true
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 25,
+          "cpu_burst": 3,
+          "first_start": 29,
+          "first_response": 4,
+          "completion_time": 32,
+          "waiting_time": 4,
+          "turnaround_time": 7,
+          "deadline": 40,
+          "overdue": false
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 28,
+          "cpu_burst": 8,
+          "first_start": 32,
+          "first_response": 4,
+          "completion_time": 40,
+          "waiting_time": 4,
+          "turnaround_time": 12,
+          "deadline": null,
+          "overdue": null
+        }
+      ]
+    },
+    "RR_q2": {
+      "metrics": {
+        "avg_waiting_time": 5.125,
+        "avg_turnaround_time": 10.125,
+        "avg_cat_a_first_response": 2.5,
+        "deadline_jobs_count": 5,
+        "overdue_count": 0,
+        "overdue_ratio": 0.0,
+        "avg_waiting_by_category": {
+          "A類": 2.5,
+          "B類": 4.0,
+          "C類": 8.0
+        },
+        "total_makespan": 40
+      },
+      "segments": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 9,
+          "end": 11
+        },
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 11,
+          "end": 13
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 13,
+          "end": 15
+        },
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "start": 15,
+          "end": 17
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "start": 17,
+          "end": 19
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 19,
+          "end": 21
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "start": 21,
+          "end": 23
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "start": 23,
+          "end": 24
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 24,
+          "end": 26
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "start": 26,
+          "end": 28
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 28,
+          "end": 30
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 30,
+          "end": 32
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "start": 32,
+          "end": 33
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "start": 33,
+          "end": 34
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 34,
+          "end": 36
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 36,
+          "end": 38
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "start": 38,
+          "end": 40
+        }
+      ],
+      "per_job": [
+        {
+          "job_id": "P1",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 0,
+          "cpu_burst": 10,
+          "first_start": 0,
+          "first_response": 0,
+          "completion_time": 17,
+          "waiting_time": 7,
+          "turnaround_time": 17,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P2",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 2,
+          "cpu_burst": 3,
+          "first_start": 2,
+          "first_response": 0,
+          "completion_time": 7,
+          "waiting_time": 2,
+          "turnaround_time": 5,
+          "deadline": 17,
+          "overdue": false
+        },
+        {
+          "job_id": "P3",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 5,
+          "cpu_burst": 2,
+          "first_start": 7,
+          "first_response": 2,
+          "completion_time": 9,
+          "waiting_time": 2,
+          "turnaround_time": 4,
+          "deadline": 10,
+          "overdue": false
+        },
+        {
+          "job_id": "P4",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 12,
+          "cpu_burst": 9,
+          "first_start": 13,
+          "first_response": 1,
+          "completion_time": 34,
+          "waiting_time": 13,
+          "turnaround_time": 22,
+          "deadline": null,
+          "overdue": null
+        },
+        {
+          "job_id": "P5",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 14,
+          "cpu_burst": 4,
+          "first_start": 17,
+          "first_response": 3,
+          "completion_time": 23,
+          "waiting_time": 5,
+          "turnaround_time": 9,
+          "deadline": 29,
+          "overdue": false
+        },
+        {
+          "job_id": "P6",
+          "category": "A類:異常船舶派遣評分",
+          "arrival_time": 20,
+          "cpu_burst": 1,
+          "first_start": 23,
+          "first_response": 3,
+          "completion_time": 24,
+          "waiting_time": 3,
+          "turnaround_time": 4,
+          "deadline": 25,
+          "overdue": false
+        },
+        {
+          "job_id": "P7",
+          "category": "B類:無人機遙測更新",
+          "arrival_time": 25,
+          "cpu_burst": 3,
+          "first_start": 26,
+          "first_response": 1,
+          "completion_time": 33,
+          "waiting_time": 5,
+          "turnaround_time": 8,
+          "deadline": 40,
+          "overdue": false
+        },
+        {
+          "job_id": "P8",
+          "category": "C類:港區影像AI分析",
+          "arrival_time": 28,
+          "cpu_burst": 8,
+          "first_start": 30,
+          "first_response": 2,
+          "completion_time": 40,
+          "waiting_time": 4,
+          "turnaround_time": 12,
+          "deadline": null,
+          "overdue": null
+        }
+      ]
+    }
+  }
+}

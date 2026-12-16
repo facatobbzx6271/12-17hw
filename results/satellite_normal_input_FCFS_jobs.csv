@@ -1,0 +1,9 @@
+﻿job_id,category,arrival_time,cpu_burst,first_start,first_response,completion_time,waiting_time,turnaround_time,deadline,overdue
+P1,C類:港區影像AI分析,0,10,0,0,10,0,10,,
+P2,B類:無人機遙測更新,2,3,10,8,13,8,11,17,False
+P3,A類:異常船舶派遣評分,5,2,13,8,15,8,10,10,True
+P4,C類:港區影像AI分析,12,9,15,3,24,3,12,,
+P5,B類:無人機遙測更新,14,4,24,10,28,10,14,29,False
+P6,A類:異常船舶派遣評分,20,1,28,8,29,8,9,25,True
+P7,B類:無人機遙測更新,25,3,29,4,32,4,7,40,False
+P8,C類:港區影像AI分析,28,8,32,4,40,4,12,,

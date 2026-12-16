@@ -1,0 +1,15 @@
+{
+  "scenario": "衛星應用：正常情境",
+  "time_unit": "ms",
+  "quantum": 2,
+  "jobs": [
+    {"job_id": "P1", "category": "C類:港區影像AI分析", "arrival_time": 0, "cpu_burst": 10, "priority": 3, "relative_deadline": null, "absolute_deadline": null},
+    {"job_id": "P2", "category": "B類:無人機遙測更新", "arrival_time": 2, "cpu_burst": 3, "priority": 2, "relative_deadline": 15, "absolute_deadline": 17},
+    {"job_id": "P3", "category": "A類:異常船舶派遣評分", "arrival_time": 5, "cpu_burst": 2, "priority": 1, "relative_deadline": 5, "absolute_deadline": 10},
+    {"job_id": "P4", "category": "C類:港區影像AI分析", "arrival_time": 12, "cpu_burst": 9, "priority": 3, "relative_deadline": null, "absolute_deadline": null},
+    {"job_id": "P5", "category": "B類:無人機遙測更新", "arrival_time": 14, "cpu_burst": 4, "priority": 2, "relative_deadline": 15, "absolute_deadline": 29},
+    {"job_id": "P6", "category": "A類:異常船舶派遣評分", "arrival_time": 20, "cpu_burst": 1, "priority": 1, "relative_deadline": 5, "absolute_deadline": 25},
+    {"job_id": "P7", "category": "B類:無人機遙測更新", "arrival_time": 25, "cpu_burst": 3, "priority": 2, "relative_deadline": 15, "absolute_deadline": 40},
+    {"job_id": "P8", "category": "C類:港區影像AI分析", "arrival_time": 28, "cpu_burst": 8, "priority": 3, "relative_deadline": null, "absolute_deadline": null}
+  ]
+}
